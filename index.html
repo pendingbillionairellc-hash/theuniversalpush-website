@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Universal Push website</title>
-<meta name="claude:search" content="A bold draft company website for The Universal Push Inc., a Florida construction company with transportation, care and government contracting divisions. It opens on a full-screen sliding photo hero with huge type, a gold ticker band, animated stat counters and photo cards for each division, plus about, contact, and template privacy and terms pages. Deep navy, electric blue and gold with the company's globe logo, like a modern contractor or logistics brand site.">
+<meta name="claude:search" content="A bold draft company website for The Universal Push Inc., a Florida construction company with transportation, import and export, care and government contracting divisions. It opens on a full-screen sliding photo hero with huge type, a gold ticker band, animated stat counters and photo cards for each division, plus about, contact, and template privacy and terms pages. Deep navy, electric blue and gold with the company's globe logo, like a modern contractor or logistics brand site.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap">
@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#070f2e);--ink:light-dark(#0b1230,#eef2ff);--soft:light-dark(#4a5476,#b6c1e6);
 --panel:light-dark(#f1f4ff,#0f1b48);--line:light-dark(#d9e0f5,#24336e);
---navy:#06123a;--blue:#0a56f0;--elec:#2f7bff;--gold:#ffbd20;--cyan:#19d3ff;--coral:#ff6b5e;--violet:#8b7bff}
+--navy:#06123a;--blue:#0a56f0;--elec:#2f7bff;--gold:#ffbd20;--cyan:#19d3ff;--coral:#ff6b5e;--violet:#8b7bff;--green:#3ddc97}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -117,7 +117,7 @@ a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--
 .pagehead .wrap{position:relative;z-index:1}
 .pagehead .lead{color:#d6def8}
 .pagehead .tag{display:inline-block;background:var(--c,var(--gold));color:#0a0f22;font-weight:800;border-radius:999px;padding:4px 14px;margin-bottom:18px}
-[data-view=construction]{--c:var(--gold)}[data-view=transportation]{--c:var(--cyan)}[data-view=care]{--c:var(--coral)}[data-view=government]{--c:var(--violet)}
+[data-view=construction]{--c:var(--gold)}[data-view=transportation]{--c:var(--cyan)}[data-view=care]{--c:var(--coral)}[data-view=government]{--c:var(--violet)}[data-view=trade]{--c:var(--green)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px)}
 ul.svc{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 ul.svc li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:transform .2s,border-color .2s}
@@ -157,7 +157,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 <header><div class="wrap">
 <a class="logo" href="#home"><span class="mark"><img src="logo.png" alt="The Universal Push logo"></span><span>The Universal Push<small>Florida construction company</small></span></a>
 <nav class="scroll" aria-label="Main">
-<a href="#home">Home</a><a href="#about">About</a><a href="#construction">Construction</a><a href="#transportation">Transportation</a><a href="#care">Care</a><a href="#government">Government</a><a href="#contact">Contact</a>
+<a href="#home">Home</a><a href="#about">About</a><a href="#construction">Construction</a><a href="#transportation">Transportation</a><a href="#trade">Import/Export</a><a href="#care">Care</a><a href="#government">Government</a><a href="#contact">Contact</a>
 </nav></div></header>
 
 <main>
@@ -169,7 +169,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 <div>
 <span class="kicker"><i></i>Florida construction company</span>
 <h1>We build it.<br>We move it.<br><span class="hl">We push it forward.</span></h1>
-<p class="lead">The Universal Push Inc. is a Florida construction company. We renovate and build in Florida and take on infrastructure work in West Africa, with our own transportation, care and government contracting divisions.</p>
+<p class="lead">The Universal Push Inc. is a Florida construction company. We renovate and build in Florida and take on infrastructure work in West Africa, with our own transportation, import and export, care and government contracting divisions.</p>
 <div class="acts"><a class="btn" href="#construction">See our work →</a><a class="btn ghost" href="#contact">Start a project</a></div>
 <div class="dots" id="dots" aria-label="Choose background photo"></div>
 </div>
@@ -184,7 +184,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 <div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
 
 <div class="stats band"><div class="wrap">
-<h2 class="rv">One company. <span class="hl">Four ways</span> to get work done.</h2>
+<h2 class="rv">One company. <span class="hl">Five ways</span> to get work done.</h2>
 <div class="nums" id="nums"></div>
 </div></div>
 
@@ -211,7 +211,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 <div class="split"><div>
 <span class="tag">About us</span>
 <h1>About The Universal Push</h1>
-<p class="lead">A Florida construction company with divisions in transportation, care and government contracting.</p>
+<p class="lead">A Florida construction company with divisions in transportation, import and export, care and government contracting.</p>
 <p>We started TUP to push forward the projects our community needs: homes renovated and back in use, freight and medical supplies delivered on time, adults with disabilities living in a real home, and public work done well.</p>
 </div><div class="bigmark rv"><img src="logo.png" alt="The Universal Push logo: a globe with homes, city buildings, a bus and an airplane"></div></div>
 </div></div>
@@ -264,6 +264,23 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 <div class="rv"><h2>Services</h2><ul class="svc" id="svc-tr"></ul></div>
 <div class="rv"><h2>Fleet</h2><ul class="svc" id="fleet" style="margin-bottom:28px"></ul>
 <div class="photo"><img src="medical-transport.jpg" alt="A white and orange medical transport vehicle parked outside a building" loading="lazy"></div></div>
+</div></div></div>
+</section>
+
+<!-- IMPORT / EXPORT -->
+<section data-view="trade">
+<div class="pagehead"><img src="port.jpg" alt=""><div class="wrap band" style="padding-block:0">
+<span class="tag">Import and export</span>
+<h1>Universal Push<br>Import &amp; Export</h1>
+<p class="lead">Moving goods between the United States and the world, from building materials and equipment to the supplies our other divisions and our clients need.</p>
+</div></div>
+<div class="band"><div class="wrap">
+<div class="ids rv" id="ids-trade"></div>
+<div class="two" style="margin-top:48px">
+<div class="rv"><h2>Services</h2><ul class="svc" id="svc-trade"></ul></div>
+<div class="rv"><h2>How it fits</h2><p>Import and export ties our divisions together: materials for our construction projects at home and abroad, and freight that our own trucks can carry on from the port.</p>
+<div class="photo" style="margin:24px 0"><img src="port.jpg" alt="Aerial view of a container port with ships, cranes and stacked shipping containers" loading="lazy"></div>
+<a class="btn" href="#contact">Talk to us about a shipment</a></div>
 </div></div></div>
 </section>
 
@@ -379,9 +396,9 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 </div></div>
 <footer class="band" style="padding-block:56px"><div class="wrap">
 <div><span class="mark" style="display:inline-grid;margin-bottom:14px"><img src="logo.png" alt="" style="height:64px"></span><br><strong style="color:#fff;font-size:18px">The Universal Push Inc.</strong><p>Florida construction company</p><p><a href="tel:+14076923946">407-692-3946</a><a href="mailto:contact@theuniversalpush.com">contact@theuniversalpush.com</a></p></div>
-<div><a href="#about">About</a><a href="#construction">Construction</a><a href="#transportation">Transportation</a><a href="#care">Care</a><a href="#government">Government</a></div>
+<div><a href="#about">About</a><a href="#construction">Construction</a><a href="#transportation">Transportation</a><a href="#trade">Import and export</a><a href="#care">Care</a><a href="#government">Government</a></div>
 <div><a href="#contact">Contact</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a><span>UEI RKYNQ9KTAYL5 · CAGE 170B1</span></div>
-<p class="credits">© <span id="yr"></span> The Universal Push Inc. All rights reserved. Photo credits: roof framing by NIOSH (public domain); school construction in Ghana by Jennifer Aldridge, U.S. Army Corps of Engineers (public domain); highway truck by Robson Hatsukami Morgan (CC0); medical transport vehicle by Senior Airman Christopher Toon, U.S. Air Force (public domain); nurse by Linda Bartlett, National Cancer Institute (public domain). All via Wikimedia Commons.</p>
+<p class="credits">© <span id="yr"></span> The Universal Push Inc. All rights reserved. Photo credits: roof framing by NIOSH (public domain); school construction in Ghana by Jennifer Aldridge, U.S. Army Corps of Engineers (public domain); highway truck by Robson Hatsukami Morgan (CC0); medical transport vehicle by Senior Airman Christopher Toon, U.S. Air Force (public domain); Port of Miami aerial by James R. Tourtellotte (public domain); nurse by Linda Bartlett, National Cancer Institute (public domain). All via Wikimedia Commons.</p>
 </div></footer>
 
 <script>
@@ -389,11 +406,12 @@ footer .credits{grid-column:1/-1;border-top:1px solid #1c2a5e;padding-top:18px;f
 const sectors=[
 ["construction","Construction","construction-us.jpg","var(--gold)","Our core business: renovations, real estate and general construction in Florida, and infrastructure in West Africa.","Core business"],
 ["transportation","Transportation","trucking.jpg","var(--cyan)","Medical transport and courier routes, and all kinds of trucking.","Freight and medical"],
+["trade","Import & Export","port.jpg","var(--green)","Sourcing, buying and shipping goods between the United States and markets abroad.","Global trade"],
 ["care","Care","care.jpg","var(--coral)","Group homes for adults with developmental disabilities, with mental health services coming soon.","Group homes"],
 ["government","Government","construction-africa.jpg","var(--violet)","Capability statement, SAM.gov IDs and the codes agencies search by.","SAM.gov active"]];
-const nums=[[4,"","Divisions under one roof"],[2,"","Continents: the US and West Africa"],[5,"","Residents per group home, family style"],[26,"-ft","Box truck for freight routes"]];
-const tick=["Construction","Renovation","Real estate","Trucking and freight","Medical transport","Group homes","Government contracting","West Africa infrastructure"];
-const facts=[["Legal name","The Universal Push Inc."],["Entity","Florida corporation"],["Headquarters",'Florida'],["Primary business","Construction"],["Divisions","Construction, transportation, care, government contracting"],["SAM.gov","Active"],["UEI","RKYNQ9KTAYL5"],["CAGE code","170B1"],["Year founded",''],["Florida document number",''],["Phone","407-692-3946"],["Email","contact@theuniversalpush.com"]];
+const nums=[[5,"","Divisions under one roof"],[2,"","Continents: the US and West Africa"],[5,"","Residents per group home, family style"],[26,"-ft","Box truck for freight routes"]];
+const tick=["Construction","Renovation","Real estate","Trucking and freight","Medical transport","Import and export","Group homes","Government contracting","West Africa infrastructure"];
+const facts=[["Legal name","The Universal Push Inc."],["Entity","Florida corporation"],["Headquarters",'Florida'],["Primary business","Construction"],["Divisions","Construction, transportation, import and export, care, government contracting"],["SAM.gov","Active"],["UEI","RKYNQ9KTAYL5"],["CAGE code","170B1"],["Year founded",''],["Florida document number",''],["Phone","407-692-3946"],["Email","contact@theuniversalpush.com"]];
 const ops=[["Base",'Florida'],["Reach","Florida projects at home, infrastructure work in West Africa."],["Work as","Owner, prime contractor or subcontractor."],["Records","Active SAM.gov registration, renewed every year."]];
 const care=[["Residential living","A family-style home for up to five adults, with private and shared spaces."],["Daily living support","Help with meals, routines, medication reminders and getting to appointments."],["Community life","Outings, activities and connections to work, school and day programs."],["Mental health services","Support for adults living with mental health conditions.<span class=\"soon\">Coming soon</span>"]];
 const gov=[["Construction and building systems","General construction, building systems and facility improvements."],["Grounds and site work","Landscaping, grounds maintenance and site clean-up."],["Real estate renovation","Renovation and rehabilitation of residential property."],["Transportation and logistics","Medical courier routes, trucking and local freight."],["Residential care","Group homes for adults with developmental disabilities."]];
@@ -402,11 +420,12 @@ const con=[["Renovations and general construction","Remodels, build-outs and fac
 const where=[["Florida","Renovations, flips and a growing property portfolio."],["West Africa","Liberia and the region: infrastructure and energy projects in development."]];
 const steps=[["Scope","We review the drawings or solicitation and visit the site."],["Price","A clear, itemized quote with a schedule."],["Build","Crews and partners on site, with regular progress updates."],["Close out","Walk-through, punch list and documentation."]];
 const tr=[["Medical transport and courier","Scheduled and on-demand runs for clinics, labs and pharmacies, including specimens and prescriptions."],["Trucking and freight","Local and regional freight, route deliveries and dedicated runs."],["Box truck delivery","Route and freight deliveries with a 26-ft box truck."],["Hot shot and small loads","Pickup truck runs for urgent or smaller freight."]];
+const trade=[["Importing","Sourcing and buying products, materials and equipment from overseas suppliers."],["Exporting","Supplying US-made goods, building materials and equipment to buyers abroad."],["Shipping coordination","Working with freight forwarders and customs brokers to move cargo by sea and air."],["Port to door","Inland delivery from the port using our own transportation division."]];
 const fleet=[["26-ft box truck","Route and freight work"],["Pickup truck","Hot shot and small loads"],["Experience",'12 years of commercial driving']];
 const li=a=>a.map(([t,d])=>`<li><strong>${t}</strong>${d}</li>`).join('');
 const ids=a=>a.map(([k,v])=>`<div><span>${k}</span><strong>${v}</strong></div>`).join('');
 const $=i=>document.getElementById(i);
-$('sectors').innerHTML=sectors.map(([h,t,img,c,d,tag],i)=>`<a class="sc rv${i?'':' big'}" href="#${h}" style="--c:${c}"><img src="${img}" alt="" loading="lazy"><div><span class="tag">${tag}</span><h3 style="font-size:${i?26:34}px">Universal Push ${t}</h3><p>${d}</p><span class="go">Explore ${t.toLowerCase()} →</span></div></a>`).join('');
+$('sectors').innerHTML=sectors.map(([h,t,img,c,d,tag],i)=>`<a class="sc rv${i&&i<4?'':' big'}" href="#${h}" style="--c:${c}"><img src="${img}" alt="" loading="lazy"><div><span class="tag">${tag}</span><h3 style="font-size:${i&&i<4?26:34}px">Universal Push ${t}</h3><p>${d}</p><span class="go">Explore ${t.toLowerCase()} →</span></div></a>`).join('');
 $('nums').innerHTML=nums.map(([n,s,l])=>`<div class="num rv"><strong data-n="${n}" data-s="${s}">${n}${s}</strong><span>${l}</span></div>`).join('');
 const t=tick.map(x=>`<span>${x}</span>`).join('');$('ticker').innerHTML=t+t;
 $('facts').innerHTML=facts.map(([k,v])=>`<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('');
@@ -415,7 +434,7 @@ $('ids-gov').innerHTML=ids([["UEI","RKYNQ9KTAYL5"],["CAGE code","170B1"],["SAM.g
 $('ids-care').innerHTML=ids([["Residents per home","Up to 5"],["Area","Florida"],["Next","Mental health"]]);
 $('ids-con').innerHTML=ids([["Home base","Florida"],["Abroad","Liberia, West Africa"],["Role","Owner, prime or sub"]]);
 $('ids-tr').innerHTML=ids([["Base","Florida"],["Focus","Medical transport"],["Fleet","Box truck and pickup"]]);
-$('svc-care').innerHTML=li(care);$('svc-gov').innerHTML=li(gov);$('svc-con').innerHTML=li(con);$('svc-tr').innerHTML=li(tr);$('fleet').innerHTML=li(fleet);$('where').innerHTML=li(where);
+$('svc-care').innerHTML=li(care);$('svc-gov').innerHTML=li(gov);$('svc-con').innerHTML=li(con);$('svc-tr').innerHTML=li(tr);$('fleet').innerHTML=li(fleet);$('svc-trade').innerHTML=li(trade);$('ids-trade').innerHTML=ids([["Base","Florida"],["Reach","International"],["Works with","Construction and trucking"]]);$('where').innerHTML=li(where);
 $('steps').innerHTML=steps.map(([s,d])=>`<div><h3>${s}</h3><span>${d}</span></div>`).join('');
 $('naics').innerHTML=naics.map(([c,d])=>`<tr><td><strong>${c}</strong></td><td>${d}</td></tr>`).join('');
 $('yr').textContent=new Date().getFullYear();
@@ -432,7 +451,7 @@ const count=el=>{const n=+el.dataset.n,s=el.dataset.s;if(reduce)return;const t0=
 // reveal
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(e.target)}}),{threshold:.15}):null;
 const watch=()=>document.querySelectorAll('[data-view].on .rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
-const views=['home','about','construction','transportation','care','government','contact','privacy','terms'];
+const views=['home','about','construction','transportation','trade','care','government','contact','privacy','terms'];
 const show=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'home';
 document.querySelectorAll('[data-view]').forEach(s=>s.classList.toggle('on',s.dataset.view===v));
 document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
